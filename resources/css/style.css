@@ -1,0 +1,10 @@
+.masthead {
+  height: 70vh; /* Cambiato a 50vh (metà schermo) così non copre tutta la pagina, lasciando spazio alla card sotto */
+  
+  /* CORRETTO: l'immagine e il colore di overlay vanno separati, oppure uniti usando linear-gradient */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/public/img/mondiale.jpg');
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
