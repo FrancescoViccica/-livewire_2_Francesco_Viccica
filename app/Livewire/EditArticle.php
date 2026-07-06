@@ -5,6 +5,7 @@ namespace App\Livewire;
 use Livewire\Component;
 use Livewire\Attributes\Validate;
 use Livewire\WithFileUploads;
+use Illuminate\Support\Facades\Auth;
 use App\Models\Article;
 
 
@@ -36,7 +37,7 @@ public function updateArticle(){
 $this->validate();
 
 $this->article->update([
-    'user_id'  => auth()->id(),
+    'user_id'  => Auth::id(),
     'title' => $this->title,
     'subtitle' => $this->subtitle,
     'body' => $this->body,
